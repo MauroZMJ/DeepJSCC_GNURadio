@@ -1,0 +1,5 @@
+./include/gnuradio/customModule/payload_extraction.hUnknown -std=c++xx flag used
+./include/gnuradio/customModule/payload_extraction.hUnknown -std=c++xx flag used
+./include/gnuradio/customModule/payload_extraction.hUnknown -std=c++xx flag used
+./include/gnuradio/customModule/payload_extraction.hError occurred while running CASTXML:  status:1
+./include/gnuradio/customModule/payload_extraction.hError occurred while running CASTXML:  status:1
