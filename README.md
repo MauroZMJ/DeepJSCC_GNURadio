@@ -72,7 +72,7 @@ For GPU inference, install a PyTorch build compatible with your CUDA setup. The 
 
 ### 4. Prepare the trained checkpoint and receiver block
 
-Provide a compatible **`resnet_vit_dc.pt`** checkpoint for both Python apps. Model weights are not included in this checkout. Pass their location explicitly using `--checkpoint`, as shown below; the built-in default points to the original developer's local directory.
+Download the trained JSCC model checkpoint **`resnet_vit_dc.pt`** from [JSCC_Radio on ModelScope](https://modelscope.cn/models/zmjcc1/JSCC_Radio/files). Model weights are hosted separately and are not included in this checkout. Save the checkpoint locally and use the same file for both Python apps. Pass its location explicitly using `--checkpoint`, as shown below; the built-in default points to the original developer's local directory.
 
 In GNU Radio Companion, open [`Simulation_Platform/OFDM_Receiver_Block.grc`](Simulation_Platform/OFDM_Receiver_Block.grc) and choose **Generate** to register the receiver hierarchy, whose block ID is `new_hier`. Reload the block library or restart Companion if it is not discovered. This is a one-time preparation step before opening `rx_v4.grc` on a fresh installation.
 
